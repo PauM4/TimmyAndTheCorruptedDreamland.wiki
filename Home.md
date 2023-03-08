@@ -16,7 +16,7 @@
 
 **Biel Rubio Dieste**
 * Insertar funcion aqui
-* GitHub: [Joeltecke25](https://github.com/Joeltecke25)
+* GitHub: [BielRubio](https://github.com/BielRubio)
 
 **Oriol Martín Corella**
 * Insertar funcion aqui
@@ -24,11 +24,11 @@
 
 **Xavier Prats Paredes**
 * Insertar funcion aqui
-* GitHub: [IvanBSupc](http://github.com/IvanBSupc)
+* GitHub: [Xarderos](https://github.com/Xarderos)
 
 **Xiao Shan Costajussà Bellver**
 * Insertar funcion aqui
-* GitHub: [IvanBSupc](http://github.com/IvanBSupc)
+* GitHub: [xaita](https://github.com/xaita)
 
 **Ignacio Moreno Navarro**
 * Insertar funcion aqui
@@ -36,6 +36,6 @@
 
 **David Ruiz Luengo**
 * Insertar funcion aqui
-* GitHub: [IvanBSupc](http://github.com/IvanBSupc)
+* GitHub: [xdavido](https://github.com/xdavido)
 
 # Index of sections
