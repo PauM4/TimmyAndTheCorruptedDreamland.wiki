@@ -32,7 +32,7 @@
 
 **Ignacio Moreno Navarro**
 * Insertar funcion aqui
-* GitHub: [IvanBSupc](http://github.com/IvanBSupc)
+* GitHub: [NachoMoren](https://github.com/NachoMoren)
 
 **David Ruiz Luengo**
 * Insertar funcion aqui
