@@ -39,7 +39,7 @@
 * GitHub: [xdavido](https://github.com/xdavido)
 
 # Index of sections
-* 1. [Game Design Document (GDD)](https://github.com/PauM4/Windjammers/wiki/1.-General-Analysis)
+* 1- [Game Design Document (GDD)](https://github.com/PauM4/Windjammers/wiki/1.-General-Analysis)
 * [2. Tech Design Document (TDD)](https://github.com/PauM4/Windjammers/wiki/2.-Design)
 * [3. GUI Design Document](https://github.com/PauM4/Windjammers/wiki/3.-Art)
 * [4. Production Plan](https://github.com/PauM4/Windjammers/wiki/4.-Audio)
