@@ -11,7 +11,7 @@
 * GitHub: [PauM4](https://github.com/PauM4)
 
 **Arnau González Acosta**
-* Insertar funcion aqui
+* Narrative & Systems Designer
 * GitHub: [arinWald](https://github.com/arinWald)
 
 **Biel Rubio Dieste**
