@@ -19,7 +19,7 @@
 * GitHub: [BielRubio](https://github.com/BielRubio)
 
 **Oriol Martín Corella**
-* Insertar funcion aqui
+* Programmer
 * GitHub: [Urii98](https://github.com/Urii98)
 
 **Xavier Prats Paredes**
