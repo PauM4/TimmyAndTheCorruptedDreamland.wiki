@@ -1,6 +1,6 @@
-# Electronic Tarts: Timmy And The Corrupted Dreamland
+# Electronic Farts: Timmy And The Corrupted Dreamland
 
-## Electronic tarts
+## Electronic Farts
 
 ## Timmy And The Corrupted Dreamland
 
