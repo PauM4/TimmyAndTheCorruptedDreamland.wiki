@@ -7,7 +7,7 @@
 # Team members
 
 **Pau Argiz Gutiérrez**
-* Team Lead & Producer
+* Team Lead & Management, Producer
 * GitHub: [PauM4](https://github.com/PauM4)
 
 **Arnau González Acosta**
