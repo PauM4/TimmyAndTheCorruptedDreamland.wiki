@@ -3,9 +3,8 @@
 ## Electronic Farts
 
 ## Timmy And The Corrupted Dreamland
-
+![F_Timmy_Title](https://user-images.githubusercontent.com/99996753/225107890-8b1c1b91-243b-4963-b168-18307f0a2c67.png)
 # Team members
-
 **Pau Argiz Gutiérrez**
 * Team Lead & Management, Producer
 * GitHub: [PauM4](https://github.com/PauM4)
