@@ -35,7 +35,7 @@
 * GitHub: [NachoMoren](https://github.com/NachoMoren)
 
 **David Ruiz Luengo**
-* Insertar funcion aqui
+* Concepts designer, Artist
 * GitHub: [xdavido](https://github.com/xdavido)
 
 # Index of sections
