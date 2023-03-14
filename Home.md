@@ -2,8 +2,12 @@
 
 ## Electronic Farts
 ![Electronic Farts glitch](https://user-images.githubusercontent.com/99996753/225108060-53dca298-4096-49c9-9055-cbc931d8e3a6.png)
+
 ## Timmy And The Corrupted Dreamland
 ![F_Timmy_Title](https://user-images.githubusercontent.com/99996753/225107890-8b1c1b91-243b-4963-b168-18307f0a2c67.png)
+
+Timmy and the Corrupted Dreamland is a turn-based combat RPG video game, set in farytales. In this game, you will follow the story of Timmy, a boy who has fallen asleep and who has woken up in DreamLand. It has always been said that it was a place of fades and joy, maybe something has changed... Join Timmy in his glorious adventure to discover what is happening in DreamLand and what or who is causing all the corruption. Or at least he will try...
+
 # Team members
 **Pau Argiz Gutiérrez**
 * Team Lead & Management, Producer
