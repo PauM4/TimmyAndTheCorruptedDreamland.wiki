@@ -23,7 +23,7 @@
 * GitHub: [Urii98](https://github.com/Urii98)
 
 **Xavier Prats Paredes**
-* Insertar funcion aqui
+* Lead Designer and Programmer
 * GitHub: [Xarderos](https://github.com/Xarderos)
 
 **Xiao Shan Costajussà Bellver**
