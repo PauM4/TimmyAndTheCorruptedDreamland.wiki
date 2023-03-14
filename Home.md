@@ -31,7 +31,7 @@
 * GitHub: [xaita](https://github.com/xaita)
 
 **Ignacio Moreno Navarro**
-* Insertar funcion aqui
+* Programmer
 * GitHub: [NachoMoren](https://github.com/NachoMoren)
 
 **David Ruiz Luengo**
