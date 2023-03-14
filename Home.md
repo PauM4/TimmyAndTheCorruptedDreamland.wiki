@@ -27,7 +27,7 @@
 * GitHub: [Xarderos](https://github.com/Xarderos)
 
 **Xiao Shan Costajussà Bellver**
-* Game Designer & Programer
+* Game Designer & Programmer
 * GitHub: [xaita](https://github.com/xaita)
 
 **Ignacio Moreno Navarro**
