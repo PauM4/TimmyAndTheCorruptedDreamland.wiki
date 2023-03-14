@@ -14,11 +14,11 @@
 * GitHub: [arinWald](https://github.com/arinWald)
 
 **Biel Rubio Dieste**
-* Lead Programmer
+* Programmer
 * GitHub: [BielRubio](https://github.com/BielRubio)
 
 **Oriol Martín Corella**
-* Programmer
+* Lead Programmer
 * GitHub: [Urii98](https://github.com/Urii98)
 
 **Xavier Prats Paredes**
