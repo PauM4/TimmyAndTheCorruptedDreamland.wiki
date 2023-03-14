@@ -18,7 +18,7 @@
 * GitHub: [BielRubio](https://github.com/BielRubio)
 
 **Oriol Martín Corella**
-* Lead Programmer
+* Programmer
 * GitHub: [Urii98](https://github.com/Urii98)
 
 **Xavier Prats Paredes**
