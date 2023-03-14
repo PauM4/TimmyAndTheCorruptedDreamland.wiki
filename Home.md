@@ -1,7 +1,7 @@
 # Electronic Farts: Timmy And The Corrupted Dreamland
 
 ## Electronic Farts
-
+![Electronic Farts glitch](https://user-images.githubusercontent.com/99996753/225108060-53dca298-4096-49c9-9055-cbc931d8e3a6.png)
 ## Timmy And The Corrupted Dreamland
 ![F_Timmy_Title](https://user-images.githubusercontent.com/99996753/225107890-8b1c1b91-243b-4963-b168-18307f0a2c67.png)
 # Team members
