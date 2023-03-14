@@ -27,7 +27,7 @@
 * GitHub: [Xarderos](https://github.com/Xarderos)
 
 **Xiao Shan Costajussà Bellver**
-* Insertar funcion aqui
+* Game Designer & Programer
 * GitHub: [xaita](https://github.com/xaita)
 
 **Ignacio Moreno Navarro**
