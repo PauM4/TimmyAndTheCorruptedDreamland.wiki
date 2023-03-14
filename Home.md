@@ -10,7 +10,7 @@
 * GitHub: [PauM4](https://github.com/PauM4)
 
 **Arnau González Acosta**
-* Narrative & Systems Designer, Programmer
+* Game Designer & Programmer
 * GitHub: [arinWald](https://github.com/arinWald)
 
 **Biel Rubio Dieste**
