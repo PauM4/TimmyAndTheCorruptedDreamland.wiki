@@ -15,7 +15,7 @@
 * GitHub: [arinWald](https://github.com/arinWald)
 
 **Biel Rubio Dieste**
-* Insertar funcion aqui
+* Lead Programmer
 * GitHub: [BielRubio](https://github.com/BielRubio)
 
 **Oriol Martín Corella**
