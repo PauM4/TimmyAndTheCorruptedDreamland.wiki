@@ -35,7 +35,7 @@
 * GitHub: [NachoMoren](https://github.com/NachoMoren)
 
 **David Ruiz Luengo**
-* Concept designer, Artist
+* Concept Designer, Artist
 * GitHub: [xdavido](https://github.com/xdavido)
 
 # Index of sections
