@@ -22,7 +22,7 @@
 * GitHub: [Urii98](https://github.com/Urii98)
 
 **Xavier Prats Paredes**
-* Designer and Programmer
+* Game Designer & Programmer
 * GitHub: [Xarderos](https://github.com/Xarderos)
 
 **Xiao Shan Costajussà Bellver**
